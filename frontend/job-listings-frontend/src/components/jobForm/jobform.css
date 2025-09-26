@@ -1,0 +1,33 @@
+.job-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .job-form input,
+  .job-form select {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .job-form button {
+    padding: 10px;
+    background-color: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  .job-form button:hover {
+    background-color: #16a34a;
+  }
+  
+  .error {
+    font-size: 0.8rem;
+    color: #dc2626;
+  }
+  

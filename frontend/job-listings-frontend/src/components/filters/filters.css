@@ -1,0 +1,88 @@
+.filters-hero {
+    background: linear-gradient(to right, #22c55e, #1e3a8a);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+  }
+  
+  .filters-heading h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 0.3em;
+  }
+  
+  .filters-heading h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.6em;
+  }
+  
+  .filters-heading p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.85);
+  }
+  
+  /* Search bar */
+  .filters-search {
+    margin: 30px auto 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 600px;
+  }
+  
+  .filters-search input {
+    flex: 1;
+    padding: 14px 18px;
+    font-size: 0.95rem;
+    border: none;
+    outline: none;
+    min-width: 300px;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+  }
+  
+  .search-btn {
+    padding: 14px 20px;
+    background-color: #4ade80;
+    color: #1e3a8a;
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    transition: background-color 0.2s ease;
+  }
+  
+  .search-btn:hover {
+    background-color: #86efac;
+  }
+  
+  .search-btn svg {
+    height: 20px;
+    width: 20px;
+    margin-right: 6px;
+  }
+  
+  /* Dropdowns */
+  .filters-dropdowns {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .filters-dropdowns select {
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: none;
+    font-size: 0.95rem;
+    color: #1e3a8a;
+    min-width: 160px;
+    font-weight: 500;
+  }
+  
